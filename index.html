@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <img src="assets/logo.png" alt="Logo" id="logo">
+        <h1>Product Finder System</h1>
+        <button id="themeToggle">🌙 Dark Mode</button>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-box">
+        <input type="text" id="search" placeholder="Search product...">
+        <button id="searchBtn">🔍</button>
+        <button id="voiceBtn">🎤</button>
+    </div>
+
+    <!-- FILTERS -->
+    <div class="filters">
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="mobile">Mobile</option>
+            <option value="laptop">Laptop</option>
+            <option value="bike">Bike</option>
+        </select>
+
+        <input type="number" id="minPrice" placeholder="Min Price">
+        <input type="number" id="maxPrice" placeholder="Max Price">
+        <button id="applyFilter">Apply Filter</button>
+    </div>
+
+    <p id="noResult" style="display:none; color:red; font-weight:bold;">No products found!</p>
+
+    <!-- PRODUCT LIST -->
+    <div id="product-list"></div>
+
+    <!-- ADMIN PANEL -->
+    <div id="admin-panel">
+        <h2>Add Product (Admin Only)</h2>
+        <form id="add-product-form">
+            <input type="text" id="newProductName" placeholder="Product Name" required>
+            <input type="number" id="newProductPrice" placeholder="Price" required>
+            <input type="text" id="newProductUrl" placeholder="Product URL">
+            <select id="newProductCategory">
+                <option value="mobile">Mobile</option>
+                <option value="laptop">Laptop</option>
+                <option value="bike">Bike</option>
+            </select>
+            <button type="submit">Add Product</button>
+        </form>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Product Finder. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

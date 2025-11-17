@@ -1,0 +1,103 @@
+/* BODY & DARK MODE */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #f7f7f7;
+    color: #222;
+    transition: 0.3s;
+}
+
+body.dark {
+    background: #222;
+    color: #fff;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+#logo {
+    width: 50px;
+}
+
+/* SEARCH BOX */
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+#search, #minPrice, #maxPrice {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+}
+
+#searchBtn, #voiceBtn, #applyFilter {
+    padding: 8px 12px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* FILTERS */
+.filters {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+/* PRODUCT GRID */
+#product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.product {
+    border: 1px solid #ccc;
+    padding: 15px;
+    background: white;
+    border-radius: 6px;
+    position: relative;
+    transition: 0.2s;
+}
+
+.product:hover {
+    transform: scale(1.02);
+}
+
+.product button {
+    margin-top: 5px;
+}
+
+body.dark .product {
+    background: #333;
+    border-color: #555;
+}
+
+/* ADMIN PANEL */
+#admin-panel {
+    margin-top: 30px;
+    padding: 20px;
+    border: 2px solid #000;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #555;
+}
+
+body.dark footer {
+    color: #aaa;
+}
